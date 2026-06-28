@@ -1,0 +1,3 @@
+{"_id":"gameA","id":"gameA","activeTest":"testA","tests":{"testA":{"buttonText":"Play Now"},"testB":{"buttonText":"Start Game"}}}
+{"_id":"gameB","id":"gameB","activeTest":"test2","tests":{"test1":{"jumpPower":50,"walkSpeed":20},"test2":{"jumpPower":70,"walkSpeed":30}}}
+{"_id":"gameC","id":"gameC","activeTest":"test1","tests":{"test1":{"buttonText":"Play","difficulty":"easy"},"test2":{"buttonText":"Play Now","difficulty":"normal"},"test3":{"buttonText":"Start Challenge","difficulty":"hard"}}}
