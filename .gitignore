@@ -1,0 +1,10 @@
+node_modules/
+.env
+
+# Runtime NeDB files are generated locally.
+data/*.db
+data/impressions/*.db
+
+# Keep the data directories available in fresh clones.
+!data/.gitkeep
+!data/impressions/.gitkeep

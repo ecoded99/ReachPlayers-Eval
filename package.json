@@ -1,0 +1,16 @@
+{
+  "name": "game-server",
+  "version": "1.0.0",
+  "description": "Handles the recording and reporting of different game specific events, and stores A/B testing configurations.",
+	"main": "index.js",
+	"scripts": {
+		"test": "node --test"
+	},
+  "author": "Eiad Azar",
+  "license": "ISC",
+  "dependencies": {
+    "@seald-io/nedb": "^4.1.2",
+    "express": "^5.2.1",
+    "lowdb": "^7.0.1"
+  }
+}
