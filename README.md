@@ -89,6 +89,8 @@ Game clients authenticate in two steps:
 
 Admin report and A/B config endpoints use HTTP Basic Auth with `ADMIN_USERNAME` and `ADMIN_PASSWORD`.
 
+For full endpoint details, request/response shapes, and examples, see [docs/endpoints.md](docs/endpoints.md).
+
 ## API Examples
 
 Set a base URL:
